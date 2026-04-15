@@ -1,0 +1,17 @@
+{
+    "validUsers": [
+        {
+            "id": "vwo-user-001",
+            "username": "hebiva4776@amcret.com",
+            "password": "Test@4321",
+            "expectedUsername": "Amcret"
+        }
+    ],
+    "invalidUsers": [
+        {
+            "username": "admin@admin.com",
+            "password": "Test@2024",
+            "expectedError": "Your email, password, IP address or location did not match"
+        }
+    ]
+}
